@@ -5,7 +5,7 @@ const tasksList = document.getElementById('tasks__list');
 
 
 form.addEventListener('submit', event => {
-    event.preventDefault()
+    event.preventDefault();
     if (taskInput.value) {
         const task = document.createElement('div');
         const taskTitle = document.createElement('div');
